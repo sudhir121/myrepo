@@ -1,0 +1,38 @@
+
+----------------------------
+
+Git version check:
+git --version 
+
+----------------------------
+
+NPM Version check:
+npm --version 
+
+---------------------------- 
+
+Git username & Email set:
+git config --global user.name "User Name (not nickname)"
+git config --global user.email "test@gmail.com" 
+
+---------------------------- 
+
+Check if it set:
+git config --list
+
+otherwise
+git config --global user.name
+git config --global user.email
+
+OR 
+git config --list --show-origin | findstr user 
+
+----------------------------
+
+Create empty git repo:
+
+git-init
+
+
+
+
